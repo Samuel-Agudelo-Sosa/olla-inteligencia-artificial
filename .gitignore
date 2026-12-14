@@ -1,0 +1,12 @@
+# Datos pesados (regla del proyecto)
+data/
+*.csv
+
+# Ambiente virtual
+.venv/
+venv/
+
+# Archivos temporales de Jupyter y Python
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
